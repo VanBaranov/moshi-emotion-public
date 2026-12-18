@@ -1,0 +1,11 @@
+cache/
+__pycache__/
+.DS_Store
+*.tmp
+.venv/
+
+.env
+.env.*
+*.safetensors
+runs/
+*.pyc
